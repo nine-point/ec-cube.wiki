@@ -36,7 +36,7 @@ Windows でgit diffしたときに、パーミッションが0644に変わって
 `*~`<br>
 `.DS_Store`<br>
 `git config --global core.excludesfile ~/.gitignore_global`<br>
-もちろん .env, *.log, *.local.sh 等リモートに上げたくないものを一律除外しておいてもよい 
+もちろん .env, *.log, *.local.sh 等リモートに上げたくないものを一律除外しておいてもよい
 ### ファイル名の大文字・小文字の変更を検知
 プロジェクト単位で検知するか・しないかを検討、周知及び徹底する<br>
 （サードパーティに対しても）<br>
