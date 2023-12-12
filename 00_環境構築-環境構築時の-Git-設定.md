@@ -25,6 +25,14 @@ global オプションをつけておけば、すべてのプロジェクトで�
 `git config -l | grep filemode`<br>
 無視するようコマンド実行<br>
 `git config core.filemode false`<br>
+### MAC他 .DS_Store を Git 管理から外す、他
+以下設定ファイルを作成後、git 設定を更新することでいちいち .gitignore に記載しなくても<br>
+全てのプロジェクトにおいて .DS_Store を無視するようになる<br>
+`# ~/.gitignore_global 除外ファイル`<br>
+`*~`<br>
+`.DS_Store`<br>
+`git config --global core.excludesfile ~/.gitignore_global`<br>
+もちろん .env, *.log, *.local.sh 等リモートに上げたくないものを一律除外しておいてもよい 
 ### ファイル名の大文字・小文字の変更を検知
 プロジェクト単位で検知するか・しないかを検討、周知及び徹底する<br>
 （サードパーティに対しても）<br>
@@ -53,13 +61,5 @@ git pull 時等、何らかのメッセージを残すよう Git から要求さ
 <br>
 `[{課題番号}]{URL}`<br>
 `git config commit.template .gitmessage.txt`
-### MAC .DS_Store
-MAC 上で Git を利用する場合<br>
-以下設定ファイルを作成後、git 設定を更新することでいちいち .gitignore に記載しなくても<br>
-.DS_Store を無視するようになる<br>
-`# ~/.gitignore_global 除外ファイル`<br>
-`*~`<br>
-`.DS_Store`<br>
-`git config --global core.excludesfile ~/.gitignore_global`
 ### 外部のマージツールおよび diff ツール
 詳細調査中、使いこなせれば強いか<br>
